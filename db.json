@@ -1,0 +1,76 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "courseName": "Toán Cao Cấp update",
+      "views": 20,
+      "thumbnail": "https://picsum.photos/200/300",
+      "note": "none",
+      "category": "Toán học"
+    },
+    {
+      "id": 2,
+      "courseName": "văn học cơ bản",
+      "views": 12,
+      "thumbnail": "https://picsum.photos/200/300",
+      "note": "none",
+      "category": "Văn học"
+    },
+    {
+      "id": 3,
+      "courseName": " Php 1",
+      "views": 50,
+      "thumbnail": "https://picsum.photos/200/300",
+      "note": "none",
+      "category": "Lập trình"
+    },
+    {
+      "id": 4,
+      "courseName": "Tiêng Anh Cơ bản",
+      "views": 11,
+      "thumbnail": "https://picsum.photos/200/300",
+      "note": "none",
+      "category": "Tiếng Anh"
+    },
+    {
+      "courseName": "Ngữ văn 12",
+      "views": "23",
+      "thumbnail": "https://picsum.photos/200/300",
+      "note": "kkkk",
+      "category": "Văn học",
+      "id": 5
+    },
+    {
+      "courseName": "React",
+      "views": "110",
+      "thumbnail": "https://picsum.photos/200/300",
+      "note": "none",
+      "category": "Lập trình",
+      "id": 6
+    },
+    {
+      "courseName": "Toán lớp 2",
+      "views": "123",
+      "thumbnail": "https://picsum.photos/200/300",
+      "note": "none",
+      "category": "Toán học",
+      "id": 7
+    },
+    {
+      "courseName": "Toán lớp 3 update",
+      "views": "123",
+      "thumbnail": "https://picsum.photos/200/300",
+      "note": "none",
+      "category": "Toán học",
+      "id": 8
+    }
+  ],
+  "users": [
+    {
+      "email": "bi@gmail.com",
+      "password": "$2a$10$20BKLPHsxvHBhwCf56qcZOpGK.nqaiwB39uvXAkwOUpteKKSP7e6S",
+      "username": "bi",
+      "id": 1
+    }
+  ]
+}
